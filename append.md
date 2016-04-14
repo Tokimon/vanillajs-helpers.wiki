@@ -9,12 +9,18 @@ Append HTML Element or plain HTML to the end of a given HTML Element
 
 Inclusion
 
-    import after from 'vanillajs-helpers/append';
+```javascript
+import after from 'vanillajs-helpers/append';
+```
 
 Append HTML
 
-    append(element, '<p>This is inserted after the element</p>');
+```javascript
+append(element, '<p>This is inserted after the element</p>');
+```
 
 Append HTML Element
 
-    append(element, document.getElementById('myInsertElement'));
+```javascript
+append(element, document.getElementById('myInsertElement'));
+```
