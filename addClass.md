@@ -6,6 +6,10 @@ Adds one or several class names to a HTML Element.
 
 ### Usage
 
+Inclusion
+
+    import after from 'vanillajs-helpers/append';
+
 Add a single class
 
     addClass(element, 'my-class');
