@@ -9,7 +9,7 @@ Adds one or several class names to a HTML Element.
 Inclusion
 
 ```javascript
-import after from 'vanillajs-helpers/append';
+import addClass from 'vanillajs-helpers/addClass';
 ```
 
 Add a single class
