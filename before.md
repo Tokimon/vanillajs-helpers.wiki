@@ -1,0 +1,26 @@
+Inserts HTML Element or plain HTML before a given HTML Element
+
+### Parameters
+
+- _elm_ (HTMLElement) - The HTML Element to insert before
+- _insertElm_ (String|HTMLElement) - HTML Element or HTML to insert
+
+### Usage
+
+Inclusion
+
+```javascript
+import before from 'vanillajs-helpers/before';
+```
+
+Insert HTML before a HTML Element
+
+```javascript
+before(element, '<p>This is inserted after the element</p>');
+```
+
+Insert HTML Element before a HTML Element
+
+```javascript
+before(element, document.getElementById('myInsertElement'));
+```
