@@ -8,12 +8,18 @@ Adds one or several class names to a HTML Element.
 
 Inclusion
 
-    import after from 'vanillajs-helpers/append';
+```javascript
+import after from 'vanillajs-helpers/append';
+```
 
 Add a single class
 
-    addClass(element, 'my-class');
+```javascript
+addClass(element, 'my-class');
+```
 
 To add several classes
 
-    addClass(element, 'my-class', 'my-second-class', 'my-nth-class');
+```javascript
+addClass(element, 'my-class', 'my-second-class', 'my-nth-class');
+```
