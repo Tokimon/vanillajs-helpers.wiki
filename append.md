@@ -10,7 +10,7 @@ Append HTML Element or plain HTML to the end of a given HTML Element
 Inclusion
 
 ```javascript
-import after from 'vanillajs-helpers/append';
+import append from 'vanillajs-helpers/append';
 ```
 
 Append HTML
