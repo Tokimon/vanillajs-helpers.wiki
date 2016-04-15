@@ -12,6 +12,12 @@ Collection of event handling methods.
 - Single fire event
 - Bind multiple events simultaneously
 
+## Methods
+
+- [on](#onelm-eventnames-delegation-handler)
+- [one](#oneelm-eventnames-handler)
+- [off](#offelm-eventnames-delegation-handler)
+
 ## on(elm, eventNames[, delegation], handler)
 
 Bind event handler for one or more event names (space separated).
@@ -35,26 +41,49 @@ import on from 'vanillajs-helpers/event';
 Binding an event handler
 
 ```javascript
-on(element, 'click', (e) => { /* ... do stuff ... */ });
+on(element, 'click', (e) => { /* do stuff */ });
 ```
 
 Binding one event handler to several events
 
 ```javascript
-on(element, 'click mouseenter mouseleave', (e) => { /* ... do stuff ... */ });
+on(element, 'click mouseenter mouseleave', (e) => { /* do stuff */ });
 ```
 
 Binding a delegation event handler
 
 ```javascript
-on(element, 'click', '.my-class a', (e) => { /* ... do stuff ... */ });
+on(element, 'click', '.my-class a', (e) => { /* do stuff */ });
 ```
 
 Binding one delegation event handler to several events
 
 ```javascript
-on(element, 'click mouseenter mouseleave', '.my-class a', (e) => { /* ... do stuff ... */ });
+on(element, 'click mouseenter mouseleave', '.my-class a', (e) => { /* do stuff */ });
 ```
+
+## one(elm, eventNames, handler)
+
+Bind an event handler for one or more event names (space separated) that will only trigger once.
+
+### Parameters
+
+- _elm_ (HTMLElement) - HTML Element to bind the event to
+- _eventNames_ (String) - Space separated string of event names to bind the handler to
+- _delegation_ (String) - _[optional]_ Delegation selector
+- _handler_ (Function) - Handler to bind
+- **returns** (Number) - The number of event listed
+
+### Usage
+
+Inclusion
+
+```javascript
+import { one } from 'vanillajs-helpers/event';
+```
+
+_See [`on`](#onelm-eventnames-delegation-handler) for usage examples._
+
 
 ## off(elm[, eventNames[, delegation][, handler]])
 
@@ -81,13 +110,13 @@ import { off } from 'vanillajs-helpers/event';
 Removing an event handler
 
 ```javascript
-off(element, 'click', (e) => { /* ... do stuff ... */ });
+off(element, 'click', (e) => { /* do stuff */ });
 ```
 
 Removing one event handler to several events
 
 ```javascript
-off(element, 'click mouseenter mouseleave', (e) => { /* ... do stuff ... */ });
+off(element, 'click mouseenter mouseleave', (e) => { /* do stuff */ });
 ```
 
 Removing all event handler on an event
@@ -111,13 +140,13 @@ off(element);
 Removing a delegate event handler on an event
 
 ```javascript
-off(element, 'click', '.my-class a', (e) => { /* ... do stuff ... */ });
+off(element, 'click', '.my-class a', (e) => { /* do stuff */ });
 ```
 
 Removing a delegate event handler on several events
 
 ```javascript
-off(element, 'click mouseenter mouseleave', '.my-class a', (e) => { /* ... do stuff ... */ });
+off(element, 'click mouseenter mouseleave', '.my-class a', (e) => { /* do stuff */ });
 ```
 
 Removing all delegate event handlers an event
