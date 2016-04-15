@@ -39,7 +39,7 @@ Bind event handler for one or more event names (space separated).
 Inclusion
 
 ```javascript
-import on from 'vanillajs-helpers/eventSimple';
+import on from 'vanillajs-helpers/event';
 ```
 
 Binding an event handler
@@ -81,7 +81,7 @@ Bind an event handler for one or more event names (space separated) that will on
 Inclusion
 
 ```javascript
-import { one } from 'vanillajs-helpers/eventSimple';
+import { one } from 'vanillajs-helpers/event';
 ```
 
 _Same usage as [`on`](#onelm-eventnames-delegation-handler)_
@@ -107,7 +107,7 @@ Unbinds events (space separated string) for the given element. If no handler fun
 Inclusion
 
 ```javascript
-import { off } from 'vanillajs-helpers/eventSimple';
+import { off } from 'vanillajs-helpers/event';
 ```
 
 Removing an event handler
@@ -139,7 +139,7 @@ Trigger event handlers for one or more event names (space separated) with option
 Inclusion
 
 ```javascript
-import { trigger } from 'vanillajs-helpers/eventSimple';
+import { trigger } from 'vanillajs-helpers/event';
 ```
 
 Triggering events
