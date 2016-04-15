@@ -6,10 +6,11 @@ Collection of event handling methods.
 
 - Binding/unbinding of events
 - Delegate event binding/unbinding
-- Unbinding one or all handlers of an event
-- Unbinding of all event listeners on an element
-- Event name spacing
+- Remove one or all handlers of an event
+- Remove all event listeners on an element
+- Event namespacing
 - Single fire event
+- Trigger events
 - Bind multiple events simultaneously
 
 <br>
@@ -117,7 +118,7 @@ Removing an event handler
 ```javascript
 // Single event
 off(element, 'click', (e) => { /* do stuff */ });
-// Multiple evetns
+// Multiple events
 off(element, 'click mouseenter mouseleave', (e) => { /* do stuff */ });
 ```
 
