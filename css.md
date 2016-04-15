@@ -1,3 +1,5 @@
+## css(elm[, style])
+
 Get/set the styling of a HTML element
 
 ### Parameters
