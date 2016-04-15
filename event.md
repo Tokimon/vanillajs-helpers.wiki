@@ -1,6 +1,6 @@
 Collection of event handling methods.
 
-**Note:** These methods are basically just wrappers around the `add-/removeEventListener` methods, with very little extra functionality and thus much shorter than the [event](event) script, but enough for common event handling needs.
+**Note:** These methods are basically just wrappers around the `add-/removeEventListener` methods, with very little extra functionality and thus much shorter than the [eventPlus](eventPlus) script, but enough for most common event handling needs.
 
 ### Event handling techniques supported:
 
