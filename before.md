@@ -1,3 +1,5 @@
+## before(elm, insertElm)
+
 Inserts HTML Element or plain HTML before a given HTML Element
 
 ### Parameters
