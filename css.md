@@ -4,7 +4,7 @@ Get/set the styling of a HTML element
 
 ### Parameters
 - _elm_ (HTMLElement) - HTML Element to get the style from
-- _style_ (Object) - [optional] Styling to set on the element
+- _style_ (Object) - _[optional]_ Styling to set on the element
 - **returns** {Object} - Current styling on the element
 
 ### Usage
