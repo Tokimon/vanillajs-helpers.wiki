@@ -1,3 +1,5 @@
+## children(elm)
+
 Find the children of a given HTML Element
 
 ### Parameters
