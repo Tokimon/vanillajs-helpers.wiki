@@ -1,3 +1,5 @@
+## append(elm, insertElm)
+
 Append HTML Element or plain HTML to the end of a given HTML Element
 
 ### Parameters
