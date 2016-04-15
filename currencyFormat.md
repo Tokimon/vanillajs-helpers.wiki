@@ -1,4 +1,6 @@
-Create a function that formats a number to a given currency format (eg. 1000 -> 1.000,00 €)
+## currencyFormat(thousand)
+
+Creates a function that formats a number to a given currency format (eg. 1000 -> 1.000,00 €)
 
 The template string should be the number 1000 described with before and after symbols (no numbers), a thousand separator and a decimal separator followed by the number of decimals defined with zeroes:  
 `[before]1[thou.]000[dec.]00[after]` -> `$ 1,000.00`
