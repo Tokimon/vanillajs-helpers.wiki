@@ -44,7 +44,7 @@ Bind event handler for one or more event names (space separated).
 Inclusion
 
 ```javascript
-import on from 'vanillajs-helpers/event';
+import on from 'vanillajs-helpers/eventPlus';
 ```
 
 Binding an event handler
@@ -84,7 +84,7 @@ Bind an event handler for one or more event names (space separated) that will on
 Inclusion
 
 ```javascript
-import { one } from 'vanillajs-helpers/event';
+import { one } from 'vanillajs-helpers/eventPlus';
 ```
 
 _Same usage as [`on`](#onelm-eventnames-delegation-handler)_
@@ -110,7 +110,7 @@ Unbinds events (space separated string) for the given element. If no handler fun
 Inclusion
 
 ```javascript
-import { off } from 'vanillajs-helpers/event';
+import { off } from 'vanillajs-helpers/eventPlus';
 ```
 
 Removing an event handler
@@ -173,7 +173,7 @@ Trigger event handlers for one or more event names (space separated) with option
 Inclusion
 
 ```javascript
-import { trigger } from 'vanillajs-helpers/event';
+import { trigger } from 'vanillajs-helpers/eventPlus';
 ```
 
 Triggering events
@@ -207,7 +207,7 @@ Helper function that executes a given function once the document has finished lo
 ### Usage
 
 ```javascript
-import { domReady } from 'vanillajs-helpers/event';
+import { domReady } from 'vanillajs-helpers/eventPlus';
 
 domReady(() => { /* Do something once document is ready */ });
 ```
@@ -228,7 +228,7 @@ Helper function to find all bound events on a HTML element
 ### Usage
 
 ```javascript
-import { getEvents } from 'vanillajs-helpers/event';
+import { getEvents } from 'vanillajs-helpers/eventPlus';
 
 const events = getEvents(element);
 
@@ -255,7 +255,7 @@ Helper function to get the `eventlistid` from a HTML Element
 ### Usage
 
 ```javascript
-import { eventListId } from 'vanillajs-helpers/event';
+import { eventListId } from 'vanillajs-helpers/eventPlus';
 
 const id = eventListId(element);
 ```
