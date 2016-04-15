@@ -1,3 +1,5 @@
+## addClass(elm, ...classNames)
+
 Adds one or several class names to a HTML Element.
 
 ### Parameters
