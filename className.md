@@ -16,7 +16,7 @@ Methods to manipulate class names on a HTML element.
 import className from 'vanillajs-helpers/className';
 ```
 
-<br>
+<br><br>
 
 ## add(elm, ...classNames)
 
@@ -37,7 +37,7 @@ addClass(element, 'my-class');
 addClass(element, 'my-class', 'my-second-class', 'my-nth-class');
 ```
 
-<br>
+<br><br>
 
 ## remove(elm, ...classNames)
 
@@ -58,7 +58,7 @@ removeClass(element, 'my-class');
 removeClass(element, 'my-class', 'my-second-class', 'my-nth-class');
 ```
 
-<br>
+<br><br>
 
 ## toggle(elm, ...classNames)
 
@@ -79,7 +79,7 @@ toggleClass(element, 'my-class');
 toggleClass(element, 'my-class', 'my-second-class', 'my-nth-class');
 ```
 
-<br>
+<br><br>
 
 ## has(elm, ...classNames)
 
@@ -100,7 +100,7 @@ hasClass(element, 'my-class');
 hasClass(element, 'my-class', 'my-second-class', 'my-nth-class');
 ```
 
-<br>
+<br><br>
 
 ## hasAny(elm, ...classNames)
 
