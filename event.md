@@ -22,6 +22,14 @@ Collection of event handling methods.
 
 <br>
 
+### Include all methods
+
+```javascript
+import event from 'vanillajs-helpers/event';
+```
+
+<br>
+
 ## on(elm, eventNames[, delegation], handler)
 
 Bind event handler for one or more event names (space separated).
@@ -39,7 +47,7 @@ Bind event handler for one or more event names (space separated).
 Inclusion
 
 ```javascript
-import on from 'vanillajs-helpers/event';
+import { on } from 'vanillajs-helpers/event';
 ```
 
 Binding an event handler
