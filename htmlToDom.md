@@ -12,5 +12,6 @@ Convert HTML into DOM node(s)
 ```javascript
 import htmlToDom from 'vanillajs-helpers/htmlToDom';
 
-htmlToDom('<p><a href="#"><span>Convert to DOM nodes</span></a></p>')
+// Convert to HTML element
+const p = htmlToDom('<p><a href="#"><span>Convert to HTML element</span></a></p>');
 ```
