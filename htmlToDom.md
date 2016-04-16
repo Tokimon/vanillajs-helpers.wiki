@@ -9,8 +9,6 @@ Convert HTML into DOM node(s)
 
 ### Usage
 
-Inclusion
-
 ```javascript
 import htmlToDom from 'vanillajs-helpers/htmlToDom';
 
