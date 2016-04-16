@@ -1,6 +1,6 @@
 ## formatNumber(num[, decCount[, sep[, dec]]])
 
-Formats a number with defined thousand and decimal separator, and a decimal limit
+Formats a number with defined thousand and decimal separator, and a decimal limit  
 (eg. 1234.567 -> '1,234.57')
 
 ### Parameters
