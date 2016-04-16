@@ -14,4 +14,5 @@ import htmlToDom from 'vanillajs-helpers/htmlToDom';
 
 // Convert to HTML element
 const p = htmlToDom('<p><a href="#"><span>Convert to HTML element</span></a></p>');
+p.firstChild; // -> <a href="#">..</a>
 ```
