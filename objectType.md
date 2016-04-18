@@ -40,7 +40,7 @@ isString('string'); // -> true
 
 <br><br>
 
-## isString(obj)
+## isArray(obj)
 
 Indicates whether the object is an array or not
 
