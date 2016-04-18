@@ -88,7 +88,7 @@ position(element);
 
 <br><br>
 
-## position([elm[, relative]])
+## position([elm])
 
 Finds the current position of a HTML Element or window.
 
