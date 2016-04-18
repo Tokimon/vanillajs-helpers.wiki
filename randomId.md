@@ -13,7 +13,7 @@ Generate a random id of the desired length
 import randomId from 'vanillajs-helpers/randomId';
 
 // Default length (10)
-randomId(10); -> 'pch6r2mjct'
+randomId(); -> 'pch6r2mjct'
 
 // Length 50
 randomId(50); -> '9g0bzgoomeuwi7iuh054dvx6rts28z2kfu4asarhw5ye7sc3di'
