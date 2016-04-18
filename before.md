@@ -9,20 +9,12 @@ Inserts HTML Element or plain HTML before a given HTML Element
 
 ### Usage
 
-Inclusion
-
 ```javascript
 import before from 'vanillajs-helpers/before';
-```
 
-Insert HTML before a HTML Element
-
-```javascript
+// Insert HTML before a HTML Element
 before(element, '<p>This is inserted after the element</p>');
-```
 
-Insert HTML Element before a HTML Element
-
-```javascript
+// Insert HTML Element before a HTML Element
 before(element, document.getElementById('myInsertElement'));
 ```
