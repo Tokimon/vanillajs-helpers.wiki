@@ -46,7 +46,7 @@ const nextSib = next(element);
 
 <br><br>
 
-## next(elm)
+## prev(elm)
 
 Get the previous sibling element of a given HTML element
 
