@@ -1,4 +1,4 @@
-## currencyFormat(thousand)
+## currencyFormat([thousand])
 
 Creates a function that formats a number to a given currency format (eg. 1000 -> 1.000,00 €)
 
