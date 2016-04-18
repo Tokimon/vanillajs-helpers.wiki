@@ -9,8 +9,6 @@ Find the index of a HTML element amongst its siblings
 
 ### Usage
 
-Inclusion
-
 ```javascript
 import elmIndex from 'vanillajs-helpers/elmIndex';
 
