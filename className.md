@@ -86,7 +86,7 @@ toggleClass(element, 'my-class', 'my-second-class', 'my-nth-class');
 Test if HTML element has all class names mentioned
 
 ### Parameters
-- _elm_ (HTMLElement) - HTML Element to check on
+- _elm_ (HTMLElement) - HTML Element to test
 - _classNames_ (String) - Class names to remove (each as an argument)
 
 ### Usage
@@ -107,7 +107,7 @@ hasClass(element, 'my-class', 'my-second-class', 'my-nth-class');
 Test if HTML element has one or more of class names mentioned
 
 ### Parameters
-- _elm_ (HTMLElement) - HTML Element to check on
+- _elm_ (HTMLElement) - HTML Element to test
 - _classNames_ (String) - Class names to remove (each as an argument)
 
 ### Usage
