@@ -9,20 +9,12 @@ Inserts HTML Element or plain HTML after a given HTML Element
 
 ### Usage
 
-Inclusion
-
 ```javascript
 import after from 'vanillajs-helpers/after';
-```
 
-Insert HTML after a HTML Element
-
-```javascript
+// Insert HTML after a HTML Element
 after(element, '<p>This is inserted after the element</p>');
-```
 
-Insert HTML Element after a HTML Element
-
-```javascript
+//Insert HTML Element after a HTML Element
 after(element, document.getElementById('myInsertElement'));
 ```
