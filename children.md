@@ -5,7 +5,7 @@ Find the children of a given HTML Element
 ### Parameters
 
 - _elm_ (HTMLElement) - [default=body] The HTML Element to find children from
-- **returns** (Array< HTMLElement >) - List of found child HTML Elements
+- **returns** (Array\<HTMLElement\>) - List of found child HTML Elements
 
 ### Usage
 
