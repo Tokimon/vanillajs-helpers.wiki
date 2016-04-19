@@ -10,7 +10,7 @@ Indicates whether the object is a function or not
 ### Usage
 
 ```javascript
-import { isFunction } from 'vanillajs-helpers/objectType';
+import isFunction from 'vanillajs-helpers/isFunction';
 
 isFunction(function() {}); // -> true
 ```
