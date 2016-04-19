@@ -14,7 +14,7 @@ Finds the current position of a HTML Element or window.
 ## Usage
 
 ```javascript
-import { scroll } from 'vanillajs-helpers/geometry';
+import scroll from 'vanillajs-helpers/scroll';
 
 // The viewport scroll position
 position();
