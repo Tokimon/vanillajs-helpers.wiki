@@ -13,16 +13,6 @@ Inclusion
 
 ```javascript
 import children from 'vanillajs-helpers/children';
-```
 
-Get children of a HTML Element
-
-```javascript
-const elmementChildren = children(element);
-```
-
-Looping each child
-
-```javascript
-children(element).forEach((child) => { /* do what ever */ });
+const elementChildren = children(element);
 ```
