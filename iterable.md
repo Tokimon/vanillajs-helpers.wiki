@@ -16,4 +16,5 @@ import iterable from 'vanillajs-helpers/iterable';
 const obj = iterable({}, ['one', 'two', 'three']);
 obj.length; // -> 3
 obj[1]; // -> 'two'
+isArray(obj) // -> false
 ```
