@@ -10,7 +10,7 @@ Indicates whether the object is a string or not
 ### Usage
 
 ```javascript
-import { isString } from 'vanillajs-helpers/objectType';
+import isString from 'vanillajs-helpers/isString';
 
 isString('string'); // -> true
 ```
