@@ -1,6 +1,6 @@
 ## camelCase(str)
 
-Transform a phrase into a camelCased word (eg. 'camel case' -> 'camelCase')
+Transform a phrase into a camelCased word
 
 ### Parameters
 
