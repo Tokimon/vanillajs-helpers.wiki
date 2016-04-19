@@ -16,7 +16,7 @@ import pascalCase from 'vanillajs-helpers/pascalCase';
 // Space separated
 pascalCase('Pascal case THIS'); // -> PascalCaseThis
 // Special char seperator
-camelCase('Pascal-case-THIS', '-'); // -> PascalCaseThis
+pascalCase('Pascal-case-THIS', '-'); // -> PascalCaseThis
 // Reg Ex seperator
-camelCase('Pascal-case THIS_linE', '[ -_]'); // -> PascalCaseThisLine
+pascalCase('Pascal-case THIS_linE', '[ -_]'); // -> PascalCaseThisLine
 ```
