@@ -25,7 +25,7 @@ Find elements
 // Find all
 const elements = find('.some-class');
 // Find all starting from given element
-const elements = find('.some-class', find('#someId')[0]);
+const elements = find('.some-class', find('#someId', true));
 // Find first (returns the element and not an array)
 const element = find('.some-class', document, true);
 ```
