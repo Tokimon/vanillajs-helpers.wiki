@@ -25,3 +25,9 @@ Set new style parameters (you can use both css 'dashed-syntax' and 'camelCase' s
 ```javascript
 const updatedStyling = css(element, {width: '10px', fontSize: '10px', 'line-height': '10px'});
 ```
+
+Get styling of a pseudo element
+
+```javascript
+const pseudoElementStyling = css(element, ':before');
+```
