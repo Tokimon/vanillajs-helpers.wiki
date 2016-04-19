@@ -13,7 +13,7 @@ Finds the size of a HTML Element or window.
 ## Usage
 
 ```javascript
-import { size } from 'vanillajs-helpers/geometry';
+import size from 'vanillajs-helpers/size';
 
 // The viewport size
 size();
