@@ -1,6 +1,6 @@
 ## size([elm])
 
-Finds the size of a HTML Element or window.
+Finds the size of a HTML Element or the window.
 
 ### Parameters
 
