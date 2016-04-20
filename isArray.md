@@ -1,6 +1,6 @@
 ## isArray(obj)
 
-Indicates whether the object is an array or not
+Indicates whether the object is an Array or not
 
 ### Parameters
 
