@@ -1,6 +1,6 @@
 ## pascalCase(str)
 
-Transform a phrase into a PascalCasedword
+Transform a phrase into a PascalCased word
 
 ### Parameters
 
