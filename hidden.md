@@ -1,6 +1,6 @@
 ## hidden(elm)
 
-Test if a given HTML element technically hidden ('display:none' or 'visibility: hidden').
+Test if a given HTML element is technically hidden ('display:none' or 'visibility: hidden').
 
 ### Parameters
 
