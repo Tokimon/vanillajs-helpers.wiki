@@ -1,6 +1,6 @@
 ## visible(elm)
 
-Test if a given HTML element is visibile (as in viewable) for the user.
+Test if a given HTML element is visible (as in viewable) for the user.
 
 **Note:** Important distinction from 'hidden' is that this test for collapsed and opaque elements as well, as those wouldn't be visible for the user.
 
