@@ -1,6 +1,6 @@
 ## objectType(obj)
 
-Returns the type of the object as a string.
+Returns the type of an object
 
 ### Parameters
 
