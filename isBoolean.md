@@ -1,11 +1,11 @@
 ## isBoolean(obj)
 
-Indicates whether the object is an array or not
+Indicates whether the object is a boolean or not
 
 ### Parameters
 
 - _obj_ (Object) - The object to test
-- **returns** (Boolean) - Is the object an array or not
+- **returns** (Boolean) - Is the object a boolean or not
 
 ### Usage
 
