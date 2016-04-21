@@ -15,7 +15,7 @@ Collection of event handling methods.
 ## Methods
 
 - [on](#onelm-eventnames-delegation-handler)
-- [one](#oneelm-eventnames-delegation-handler)
+- [once](#onceelm-eventnames-delegation-handler)
 - [off](#offelm-eventnames-handler)
 - [trigger](#triggerelm-eventnames-data)
 - [domReady](#domreadycb)
@@ -72,7 +72,7 @@ off(element, 'click', delegationHandler);
 
 <br><br>
 
-## one(elm, eventNames[, delegation], handler)
+## once(elm, eventNames[, delegation], handler)
 
 Bind an event handler for one or more event names (space separated) that will only trigger once.
 
