@@ -18,7 +18,7 @@ Collection of event handling methods.
 ## Methods
 
 - [on](#onelm-eventnames-delegation-handler)
-- [one](#oneelm-eventnames-handler)
+- [once](#onceelm-eventnames-handler)
 - [off](#offelm-eventnames-delegation-handler)
 - [trigger](#triggerelm-eventnames-data)
 - [domReady](#domreadycb)
@@ -75,7 +75,7 @@ on(element, 'click mouseenter mouseleave', '.my-class a', (e) => { /* do stuff *
 
 <br><br>
 
-## one(elm, eventNames, handler)
+## once(elm, eventNames, handler)
 
 Bind an event handler for one or more event names (space separated) that will only trigger once.
 
