@@ -1,4 +1,4 @@
-## isCollection(obj)
+# isCollection(obj)
 
 Determines whether a given object is a collection or not (Object with length and numeric keys)
 
