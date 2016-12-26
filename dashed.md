@@ -1,4 +1,4 @@
-## dashed(input)
+# dashed(input)
 
 Transform phrase into a dashed phrase  
 (eg. 'camelCase' -> 'camel-case' or 'spaced phrase' -> 'spaced-phrase')
