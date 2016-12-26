@@ -1,4 +1,4 @@
-## isBoolean(obj)
+# isBoolean(obj)
 
 Indicates whether the object is a boolean or not
 
