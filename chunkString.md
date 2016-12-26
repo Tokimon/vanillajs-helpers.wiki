@@ -1,4 +1,4 @@
-## chunkString(str[, size])
+# chunkString(str[, size])
 
 Split a String up into smaller strings of a give size (eg. 'ABCDEF' -> [AB,CD,EF])
 
