@@ -7,7 +7,7 @@ Determine if the given object is a Generator
 
 <br>
 
-## isGenerator(obj)
+# isGenerator(obj)
 
 Determine if the given object is a Generator Function
 
@@ -28,7 +28,7 @@ isGenerator('GeneratorFunction'); // -> false
 
 <br><br>
 
-## isGeneratorLike(obj)
+# isGeneratorLike(obj)
 
 Determine if the given object is a Generator(ish) object
 
