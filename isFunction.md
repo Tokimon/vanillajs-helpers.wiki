@@ -1,4 +1,4 @@
-## isFunction(obj)
+# isFunction(obj)
 
 Indicates whether the object is a function or not
 
