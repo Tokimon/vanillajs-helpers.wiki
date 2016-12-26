@@ -15,39 +15,21 @@ Inclusion
 
 ```javascript
 import currencyFormat from 'vanillajs-helpers/currencyFormat';
-```
 
-Format number to USD currency format
-
-```javascript
-const usd = currencyFormat('$ 1,000.00');
-usd(2345234.678);
-// yields '$ 2,345,234.68'
-```
-
-Format number to default currency format (euro)
-
-```javascript
+// Format number to default currency format (euro)
 const euro = currencyFormat();
-euro(2345234.678);
-// yields '2.345.234,68 €'
-```
+euro(2345234.678); // -> '2.345.234,68 €'
 
-Format number to custom currency format
+// Format number to USD currency format
+const usd = currencyFormat('$ 1,000.00');
+usd(2345234.678); // -> '$ 2,345,234.68'
 
-```javascript
+// Format number to custom currency format
 const custom = currencyFormat('# 1-000;00 ¤');
-custom(2345234.678);
-// yields '# 2-345-234;68 ¤'
-```
+custom(2345234.678); // -> '# 2-345-234;68 ¤'
 
-Specifying number of digits
-
-```javascript
+// Specifying number of digits
 const sixdigit= currencyFormat('$ 1,000.000000');
-sixdigit(2345234.678);
-// yields '$ 2,345,234.678000'
-
-sixdigit(234.12345678);
-// yields '$ 234.123457'
+sixdigit(2345234.678); // -> '$ 2,345,234.678000'
+sixdigit(234.12345678); // -> '$ 234.123457'
 ```
