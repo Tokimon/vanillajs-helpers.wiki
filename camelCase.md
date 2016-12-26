@@ -1,4 +1,4 @@
-## camelCase(input)
+# camelCase(input)
 
 Transform a phrase into a camelCased word (eg. 'camel case' -> 'camelCase')
 
