@@ -6,7 +6,7 @@ The template string should be the number 1000 described with before and after sy
 `[before]1[thou.]000[dec.]00[after]` -> `$ 1,000.00`
 
 ### Parameters
-- _thousand_ (String) - [default='1.000,00 €'] Thousand descriptor template
+- _`thousand`_ (String) - _[default='1.000,00 €']_ Thousand descriptor template
 - **returns** (Function) - Funtion that formats a give number into the given currency format
 
 ### Usage
