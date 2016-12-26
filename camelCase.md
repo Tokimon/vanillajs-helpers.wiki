@@ -5,7 +5,7 @@ Transform a phrase into a camelCased word
 ### Parameters
 
 - _str_ (String) - String to transform
-- _separator_ (String) - [default=" "] Separator between words
+- _separator_ (String) - _[default=" "]_ Separator between words
 - **returns** (String) - Transformed string
 
 ### Usage
