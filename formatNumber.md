@@ -6,7 +6,7 @@ Formats a number with defined thousand and decimal separator, and a decimal limi
 ### Parameters
 
 - _`num`_ (Number) - Number to format
-- _`decCount`_ (Number|String) - _[default=2]_ Decimal limitation expression (see '[limitDecimals](limitDecimals)' for details)
+- _`decCount`_ (Number|String) - _[default=2]_ [Decimal limitation expression](limitDecimals)
 - _`sep`_ (Char) - _[default='.']_ Thousand separator
 - _`dec`_ (Char) - _[default=',']_ Decimal separator
 - **returns** (String) - Formatted number
