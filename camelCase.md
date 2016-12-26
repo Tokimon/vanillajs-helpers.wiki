@@ -4,7 +4,7 @@ Transform a phrase into a camelCased word (eg. 'camel case' -> 'camelCase')
 
 ### Parameters
 
-- _`input`_ (String|Settings) - String to transform or settings for the transformer method
+- _`input`_ (String|_Settings_) - String to transform or settings for the transformer method
 - **returns** (String|Function) - Transformed string or a transformer method
 
 **_Settings_**
