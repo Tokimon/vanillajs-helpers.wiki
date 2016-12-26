@@ -1,4 +1,4 @@
-## camelCase(str)
+## camelCase(str[, separator])
 
 Transform a phrase into a camelCased word
 
@@ -8,7 +8,7 @@ Transform a phrase into a camelCased word
 - _separator_ (String) - _[default=" "]_ Separator between words
 - **returns** (String) - Transformed string
 
-### Usage
+## Usage
 
 ```javascript
 import camelCase from 'vanillajs-helpers/camelCase';
