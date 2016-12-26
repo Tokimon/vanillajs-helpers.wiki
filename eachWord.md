@@ -1,4 +1,4 @@
-## eachWord(phrase, cb[, separator])
+# eachWord(phrase, cb[, separator])
 
 Iterate over each word in a phrase
 
