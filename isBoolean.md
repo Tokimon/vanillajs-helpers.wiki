@@ -7,7 +7,7 @@ Indicates whether the object is a boolean or not
 - _`obj`_ (Object) - The object to test
 - **returns** (Boolean) - Is the object a boolean or not
 
-### Usage
+## Usage
 
 ```javascript
 import isBoolean from 'vanillajs-helpers/isBoolean';
