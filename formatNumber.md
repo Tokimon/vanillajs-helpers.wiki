@@ -11,7 +11,7 @@ Formats a number with defined thousand and decimal separator, and a decimal limi
 - _`dec`_ (Char) - _[default=',']_ Decimal separator
 - **returns** (String) - Formatted number
 
-### Usage
+## Usage
 
 ```javascript
 import formatNumber from 'vanillajs-helpers/formatNumber';
