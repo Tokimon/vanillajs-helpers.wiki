@@ -1,4 +1,4 @@
-## isNumber(obj)
+# isNumber(obj)
 
 Is the given object is a finite Number
 
