@@ -1,22 +1,39 @@
-## camelCase(str[, separator])
+## camelCase(str)
 
-Transform a phrase into a camelCased word
+Transform a phrase into a camelCased word (eg. 'camel case' -> 'camelCase')
 
 ### Parameters
 
-- _str_ (String) - String to transform
-- _separator_ (String) - _[default=" "]_ Separator between words
-- **returns** (String) - Transformed string
+- _`input`_ (String|Settings) - String to transform or settings for the transformer method
+- **returns** (String|Function) - Transformed string or a transformer method
+
+**_Settings_**
+- _`numbers`_ (Boolean) - Create space between numbers
+- _`abbr`_ (Boolean) - Keep abbreviations upper cased
+- _`upper`_ (Boolean) - Generate an upper cased CamelCase word
 
 ## Usage
+
+Basic usage is to just pass in a string to the method to get the camel cased word like so:
 
 ```javascript
 import camelCase from 'vanillajs-helpers/camelCase';
 
-// Space separated
 camelCase('Camel case THIS'); // -> camelCaseThis
-// Special char seperator
-camelCase('Camel-case-THIS', '-'); // -> camelCaseThis
-// Reg Ex seperator
-camelCase('Camel-case THIS_linE', '[ -_]'); // -> camelCaseThisLine
+```
+
+But you can also pass in a settings object and get out a transformer method that can be used to transform the phrase:
+
+```javascript
+import camelCase from 'vanillajs-helpers/camelCase';
+
+// Default settings
+const caser = camelCase();
+caser('data-value2-input'); // -> dataValue2input
+caser('XML data input'); // -> XmlDataInput
+
+// Adjusted settings
+const caser = camelCase({ abbr: true, numbers: true, upper: true });
+caser('data-VALUE2-input'); // -> DataVALUE2Input
+caser('XML data input'); // -> XMLDataInput
 ```
