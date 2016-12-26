@@ -1,4 +1,4 @@
-## isArray(obj)
+# isArray(obj)
 
 Indicates whether the object is an Array or not
 
