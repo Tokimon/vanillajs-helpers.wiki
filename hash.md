@@ -7,7 +7,7 @@ Generate a hash string from a given string (Built upon [this answer on stack ove
 
 <br>
 
-## hash(str)
+# hash(str)
 
 Generates a unique hash string from a string
 
@@ -26,7 +26,7 @@ hash('Hash this string'); // -> sg463l
 
 <br><br>
 
-## hashCode(str)
+# hashCode(str)
 
 Generates a unique hash code from a string
 
