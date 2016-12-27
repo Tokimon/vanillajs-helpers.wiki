@@ -1,13 +1,13 @@
-## randomId([length])
+# randomId([length])
 
 Generate a random id of the desired length
 
 ### Parameters
 
-- _length_ (Number) - [default=10] The desired length of the randomId
+- _`length`_ (Number) - _[default=10]_ The desired length of the random Id
 - **returns** (String) - A random generated string as a mix of characters and numbers
 
-### Usage
+## Usage
 
 ```javascript
 import randomId from 'vanillajs-helpers/randomId';
