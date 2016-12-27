@@ -5,7 +5,7 @@ Makes sure a given number is a certain length and fills excess space with zeroes
 ### Parameters
 
 - _`num`_ (Number|String) - The Number to add zeroes before
-- _`len`_ (Number) - The Minimum length of the number
+- _`len`_ (Number) - _[default=2]_ The Minimum length of the number
 - **returns** (String) - The Number with zeroes added before it
 
 ## Usage
