@@ -4,7 +4,7 @@ Returns the type of an object
 
 ### Parameters
 
-- _`obj`_ (Object) - The object to test
+- _`obj`_ (Object) - The object to examine
 - **returns** (String) - The name of the object type
 
 ## Usage
