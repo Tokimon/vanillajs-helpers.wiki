@@ -15,14 +15,14 @@ Limits a string to a given number of characters and adds '...' after
 import truncate from 'vanillajs-helpers/truncate';
 
 // With no max length
-truncate('Truncate this phrase with many characters'); // -> 'Truncate this phrase with many characters'
+truncate('Truncate this sentence'); // -> 'Truncate this sentence'
 
 // With default ending
-truncate('Truncate this phrase with many characters', 5); // -> 'Trunc...'
+truncate('Truncate this sentence', 5); // -> 'Trunc...'
 
 // With custom ending
-truncate('Truncate this phrase with many characters', 5, '??'); // -> 'Trunc??'
+truncate('Truncate this sentence', 5, '??'); // -> 'Trunc??'
 
 // String shorter than max length
-truncate('Truncate', 10); // -> 'Truncate'
+truncate('Truncate this', 20); // -> 'Truncate this'
 ```
