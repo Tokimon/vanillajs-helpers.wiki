@@ -1,6 +1,6 @@
 # promisefy(fn)
 
-Indicates whether the object is an Array or not
+Converts a callback based action into returning a Promise instead (assuming that the callback has the standard `(err, data)` format).
 
 ### Parameters
 
