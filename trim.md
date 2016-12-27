@@ -2,9 +2,9 @@ Various methods to trim a string
 
 **Exported methods**
 
-- [trim](#trimstrchar)
-- [trimLeft](#trimleftstrchar)
-- [trimRight](#trimrightstrchar)
+- [trim](#trimstr-char)
+- [trimLeft](#trimleftstr-char)
+- [trimRight](#trimrightstr-char)
 
 <br>
 
