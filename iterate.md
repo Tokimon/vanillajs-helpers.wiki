@@ -1,67 +1,27 @@
-Various iteration methods
-
-## Methods
-
-- [iterate](#iterableiterable-cb)
-- [words](#wordsphrase-cb-sparator)
-
-<br>
-
-## iterate(iterable, cb)
+# iterate(iterable, cb)
 
 Iterate over an object with numeric indexes (array-like) - use `return false` to break the loop prematurely.
 
-**Note:** This method has been created as it was sometimes necessary to iterate non array collections (like a Node list), which doesn't include the native array methods (forEach, reduce etc.) and I found it silly to convert those to a real array before iterating.
+**Note:**
+
+I am still considering this methods viability as it is a bit redundant now that `for...of` and the various Array methods (`forEach` and friends) exists. But I needed a method where I could just give it any kind of collection (an object with numeric keys and a length) and iterate over it while being able to call `return false` to break the loop (a bit like jQuerys `each`) without having to waste resources on converting it to an Array first.  
+But it is fundamentally a bit silly nowadays.
 
 ### Parameters
 
-- _iterable_ (Object|array) - Iteratable (Array-like) object
-- _cb_ (Function) - Method to call on each iteration
+- _`collection`_ (Object|Array) - Collection to iterate over
+- _`cb`_ (Function) - Method to call on each iteration
 - **returns** (Number) - Number of iterated items
 
-### Usage
+## Usage
 
 ```javascript
 import iterate from 'vanillajs-helpers/iterate';
 
 // Iterating over an array
-iterate([...], (item, i, obj) => { /* Return false to break */ });
+const len = iterate([1,2,3], (item, i, obj) => { /* Do ya thang */ });
+// len === 3
+
 // Iterating over an array-like object
-iterate(document.querySelectorAll('.some-class'), (item, i, obj) => { /* Return false to break */ });
-```
-
-<br><br>
-
-## words(phrase, cb[, separator])
-
-Iterate over each word in a phrase
-
-### Parameters
-
-- _words_ (String) - String containing the words to iterate over
-- _cb_ (Function) - Method to call on each word
-- **returns** (Number) - Number of words iterated
-
-### Usage
-
-```javascript
-import { words } from 'vanillajs-helpers/iterate';
-
-// Iterating over a phrase
-const length = words('iterate this phrase', (word, i, wordArray) => { /* Return false to break */ });
-// length === 3
-```
-
-Iterating over a phrase and specifying the char to split on
-
-```javascript
-const length = words('iterate-this-phrase', (word, i, wordArray) => { /* Return false to break */ }, '-');
-// length === 3
-```
-
-Iterating over a phrase and specifying the char to split on as a regular expression
-
-```javascript
-const length = words('iterate this-phrase', (word, i, wordArray) => { /* Return false to break */ }, /[\s-]+/);
-// length === 3
+iterate(document.querySelectorAll('.some-class'), (item, i, obj) => { /* Do ya thang */ });
 ```
