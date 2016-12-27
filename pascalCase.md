@@ -1,22 +1,21 @@
-## pascalCase(str)
+# pascalCase(str)
 
 Transform a phrase into a PascalCased word
 
+(Syntactic sugar for [`camelCase({ upper: true })(str)`](camelCase))
+
 ### Parameters
 
-- _str_ (String) - String to transform
-- _separator_ (String) - [default=" "] Separator between words
+- _`str`_ (String) - String to transform
 - **returns** (String) - Transformed string
 
-### Usage
+## Usage
 
 ```javascript
 import pascalCase from 'vanillajs-helpers/pascalCase';
 
 // Space separated
 pascalCase('Pascal case THIS'); // -> PascalCaseThis
-// Special char seperator
-pascalCase('Pascal-case-THIS', '-'); // -> PascalCaseThis
-// Reg Ex seperator
-pascalCase('Pascal-case THIS_linE', '[ -_]'); // -> PascalCaseThisLine
+pascalCase('Pascal-case-THIS'); // -> PascalCaseThis
+pascalCase('Pascal-case THIS_linE'); // -> PascalCaseThisLine
 ```
