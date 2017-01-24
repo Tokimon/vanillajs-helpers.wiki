@@ -14,7 +14,6 @@ Transform a phrase into a PascalCased word
 ```javascript
 import pascalCase from 'vanillajs-helpers/pascalCase';
 
-// Space separated
 pascalCase('Pascal case THIS'); // -> PascalCaseThis
 pascalCase('Pascal-case-THIS'); // -> PascalCaseThis
 pascalCase('Pascal-case THIS_linE'); // -> PascalCaseThisLine
