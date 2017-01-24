@@ -8,9 +8,9 @@ Transform a phrase into a camelCased word (eg. 'camel case' -> 'camelCase')
 - **returns** (String|Function) - Transformed string or a transformer method
 
 **_Settings_**
-- _`numbers`_ (Boolean) - Create space between numbers
-- _`abbr`_ (Boolean) - Keep abbreviations upper cased
-- _`upper`_ (Boolean) - Generate an upper cased CamelCase word
+- _`numbers`_ (Boolean) - Create uppercase letter after numbers
+- _`abbr`_ (Boolean) - Keep abbreviations uppercased
+- _`upper`_ (Boolean) - Generate an uppercased CamelCase word
 
 ## Usage
 
