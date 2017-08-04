@@ -1,6 +1,6 @@
 # RGBToHex(r[, g, b])
 
-Indicates whether the object is an Array or not
+Transforms an RGB array into a hex color
 
 ### Parameters
 
